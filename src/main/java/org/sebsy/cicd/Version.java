@@ -5,7 +5,9 @@ import java.util.Objects;
 /**
  * A semantic version, as the course defines it: MAJOR.MINOR.PATCH.
  *
- * <p>This is the class the labs grow. It has no dependency and no I/O, so a unit test runs in
+ * <p>
+ * This is the class the labs grow. It has no dependency and no I/O, so a unit
+ * test runs in
  * milliseconds and a coverage threshold means something.
  */
 public record Version(int major, int minor, int patch) implements Comparable<Version> {
@@ -42,6 +44,9 @@ public record Version(int major, int minor, int patch) implements Comparable<Ver
   }
 
   // TODO (TP 08): nextMajor() — a breaking change resets minor AND patch.
+  public Version nextMajor() {
+    return new Version(major + 1, 0, 0);
+  }
 
   @Override
   public int compareTo(Version other) {

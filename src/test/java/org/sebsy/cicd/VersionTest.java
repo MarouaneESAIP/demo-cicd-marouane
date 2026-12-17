@@ -39,4 +39,29 @@ class VersionTest {
   void parse_rejects_garbage() {
     assertThrows(IllegalArgumentException.class, () -> Version.parse("1.4"));
   }
+  @Test
+  void nextMajorIncrementsMajorAndResetsMinorAndPatch() {
+      // Arrange
+      Version v = Version.parse("1.4.2");
+  
+      // Act
+      Version next = v.nextMajor();
+  
+      // Assert
+      assertEquals(Version.parse("2.0.0"), next);
+  }
+  @Test
+void parseZeroVersion() {
+    Version v = Version.parse("0.0.0");
+    assertEquals(0, v.major());
+    assertEquals(0, v.minor());
+    assertEquals(0, v.patch());
+}
+
+@Test
+void compareMajorHigherThanMinorAndPatch() {
+    Version v2 = Version.parse("2.0.0");
+    Version v1 = Version.parse("1.99.99");
+    assertTrue(v2.compareTo(v1) > 0);
+}
 }
