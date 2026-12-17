@@ -40,3 +40,8 @@ Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a8048
 
 
 ## TP 08
+### Étape 7 - Seuil de couverture JaCoCo
+
+- **Prédiction** : Le build va probablement passer au-dessus de 80 % grâce aux tests déjà ajoutés, ou échouer si une méthode secondaire comme `toString()`, `equals()` ou un cas d'erreur de `parse()` n'est pas couverte.
+- **Verdict JaCoCo** : ``
+- **Écart** : ``
