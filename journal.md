@@ -31,4 +31,4 @@ Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a8048
 ### Étape 7 - Matrice et version du compilateur
 
 - Prédiction: Seule la branche `build (25)` va compiler, `build (21)` va échouer car JDK 21 ne peut pas cibler une release Java 25
-- Erreur exacte: ``
+- Erreur exacte: `[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project demo-cicd: Fatal error compiling: error: release version 25 not supported -> [Help 1]`
