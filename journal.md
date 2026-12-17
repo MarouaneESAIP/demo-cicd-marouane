@@ -26,3 +26,9 @@ Cache Size: ~23 MB (23899121 B)
 /usr/bin/tar -xf /home/runner/work/_temp/05fa135c-9df1-4721-ba7f-8ca89df4fe43/cache.tzst -P -C /home/runner/work/demo-cicd-marouane/demo-cicd-marouane --use-compress-program unzstd
 Cache restored successfully
 Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f
+
+
+### Étape 7 - Matrice et version du compilateur
+
+- Prédiction: Seule la branche `build (25)` va compiler, `build (21)` va échouer car JDK 21 ne peut pas cibler une release Java 25
+- Erreur exacte: ``
