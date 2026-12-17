@@ -36,4 +36,4 @@ Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a8048
 
 ### Étape 10 - Artifact sans fichier (`if-no-files-found`)
 - **Prédiction** : Le job sera vert (succès avec un simple avertissement par défaut) et le run ne contiendra aucun artifact.
-- **Ligne affichée par l'upload** : ``
+- **Ligne affichée par l'upload** : `Warning: No files were found with the provided path: dossier-inexistant/*.jar. No artifacts will be uploaded.`
