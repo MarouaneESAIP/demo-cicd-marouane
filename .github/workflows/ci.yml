@@ -27,3 +27,10 @@ jobs:
 
       - name: Build and test
         run: mvn -B verify
+
+      - if: matrix.java == '25'
+        uses: actions/upload-artifact@v7
+        with:
+          name: demo-cicd-jar
+          path: target/demo-cicd-*.jar
+          if-no-files-found: error
